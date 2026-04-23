@@ -1,7 +1,6 @@
 library(tidyverse)
-library(stringr)
-library(readr)
 library(janitor)
+library(here)
 
 # 1. Load the data
 df <- read_csv("Species_Generalized_Comparison_RHT.csv") %>%
@@ -79,4 +78,4 @@ final_output <- final_df %>%
     `Sub-Sub-Category`
   )
 
-write_csv(final_output, "Erect_Further_Breakdown.csv")
+write_csv(final_output, here("data", "Erect_Further_Breakdown.csv"))
